@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where py *)",
+      "Bash(py --version)",
+      "Read(//c/Users/HP/AppData/Local/Programs/Python/**)",
+      "Read(//c/Program Files/**)",
+      "Bash(\"/c/Users/HP/AppData/Local/Programs/Python/Python314/python.exe\" --version)",
+      "Bash(where node *)",
+      "Bash(where psql *)",
+      "Bash(psql --version)",
+      "PowerShell(node --version 2>&1)",
+      "PowerShell(npm --version 2>&1)",
+      "PowerShell(psql --version 2>&1)",
+      "PowerShell(python --version 2>&1)",
+      "PowerShell(winget search postgresql --accept-source-agreements 2>&1)",
+      "PowerShell([System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) -split \";\" | Select-String -Pattern \"postgres\" -SimpleMatch)",
+      "Bash(rm -rf \"/c/Users/HP/shadcn-space-test\")",
+      "Bash(mkdir -p \"/c/Users/HP/bakery sws/.claude\")",
+      "Bash(where.exe npm *)",
+      "Bash(xargs grep -l \"Value\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5000/api/auth/me)",
+      "Bash(curl -s -X POST http://localhost:5000/api/auth/login -H \"Content-Type: application/json\" -d '{\"email\":\"manager@bakery.test\",\"password\":\"password123\"}')",
+      "Bash(curl -s -i -X POST http://localhost:5000/api/auth/login -H \"Content-Type: application/json\" -H \"Origin: https://example-frontend.vercel.app\" -d '{\"email\":\"owner@realbakery.com\",\"password\":\"a-real-strong-password-456\"}')",
+      "Bash(curl -s -v -X POST http://localhost:5000/api/auth/login -H \"Content-Type: application/json\" -d '{\"email\":\"owner@realbakery.com\",\"password\":\"a-real-strong-password-456\"}')",
+      "PowerShell(Get-Process python -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 5000 -ErrorAction SilentlyContinue)",
+      "PowerShell(Stop-Process -Id 11348,13464,13948,20140,26884,35128,28836,32184 -Force -ErrorAction SilentlyContinue -Confirm:$false)"
+    ]
+  }
+}
